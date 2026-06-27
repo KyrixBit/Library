@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/Library/index.js" defer></script>
+    <title>Library</title>
+</head>
+<body>
+    <div class="wrapper-div">
+        <div id="library"></div>
+        <button id="new-book-btn">New Book</button>
+        <dialog id="book-dialog">
+            <form id="book-form">
+                <label>
+                    Título:
+                    <input type="text" id="title" required>
+                </label>
+                <label>
+                    Autor:
+                    <input type="text" id="author" required>
+                </label>
+                <label>
+                    Páginas:
+                    <input type="number" id="pages" required>
+                </label>
+                <label>
+                    Lido?
+                    <input type="checkbox" id="isRead">
+                </label>
+
+                <button type="submit">Adicionar</button>
+                <button type="button" id="cancel-btn">Cancelar</button>
+            </form>
+        </dialog>
+    </div>
+</body>
+</html>
